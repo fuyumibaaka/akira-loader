@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#1A1F2E</color>
+    <color name="colorPrimaryDark">#0A0C10</color>
+    <color name="colorAccent">#E5C158</color>
+    <color name="windowBackground">#0A0C10</color>
+    <color name="cardBackground">#16181D</color>
+</resources>
